@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <style>
+        body {
+            background-color: black;
+            font-family: Arial;
+            color: purple;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            background-color: #1a1a1a;
+            width: 400px; /* bigger box */
+            padding: 40px; /* more padding */
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            color: purple;
+            font-size: 28px;
+        }
+
+        input {
+            width: 95%;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid purple;
+            border-radius: 5px;
+            background-color: black;
+            color: white;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: purple;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: black;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: purple;
+        }
+
+        p {
+            margin-top: 20px;
+        }
+
+        p a {
+            color: purple;
+            text-decoration: none;
+        }
+
+        p a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>Login</h2>
+        <form>
+            <input type="text" placeholder="Username"><br>
+            <input type="password" placeholder="Password"><br>
+            <button type="submit">Login</button>
+            <p>Don't have an account?  <a href="#">Register</a></p>
+        </form>
+    </div>
+</body>
+</html>
